@@ -1,0 +1,40 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Claude / agents
+.claude/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# Vite / build
+app/dist/
+app/dist-ssr/
+app/.vite/
+*.local
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Coverage / cache
+coverage/
+.cache/
+.turbo/
+*.log
+
+# Original spec doc (binary, large)
+Mobilya_ERP_Uretim_IK_Tasarim.docx
